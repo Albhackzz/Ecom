@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221064130427",
+    "project_id": "ecoma-bfa1d",
+    "storage_bucket": "ecoma-bfa1d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221064130427:android:83e6d5c9f8c4a8732fd7de",
+        "android_client_info": {
+          "package_name": "com.example.ecomapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw1EbLgtSt7rwauiAiySpH2MGB69ayISs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
